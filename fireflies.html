@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Mini Story • Fireflies</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Whispers of Light</h1>
+    <p class="lead">
+      Fireflies gather like sparks. One lands on your sleeve. 
+      You touch the <span class="glow-text" data-play="#chime" role="button" tabindex="0"
+        aria-label="Play chime">glow</span> and the forest answers.
+    </p>
+
+    <!-- Hidden audio; JS will play it on click -->
+    <audio id="chime" preload="auto">
+      <!-- Put any small mp3 here -->
+      <source src="assets/chime.mp3" type="audio/mpeg">
+    </audio>
+
+    <nav class="choices">
+      <a class="link-button" href="index.html">← Back to gate</a>
+      <a class="link-button" href="rain.html">Try the rainy path →</a>
+    </nav>
+  </main>
+
+  <footer class="foot">
+    <a href="index.html">Home</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
